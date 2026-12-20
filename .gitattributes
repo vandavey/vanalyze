@@ -1,0 +1,23 @@
+# Vanalyze: text is UTF-8 and uses LF in the working tree and repository.
+* text=auto eol=lf
+
+# Common binary formats must not be line-ending normalized.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.7z binary
+*.dll binary
+*.exe binary
+*.pdb binary
+*.obj binary
+*.db binary
+*.sqlite binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
